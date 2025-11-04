@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>로그인 페이지</title>
+    <!-- CSS 스타일 시작 -->
+     <link rel="stylesheet" href="login.css">
+    <!-- CSS 스타일 끝 -->
+</head>
+<body>
+    <!-- 폼 컨테이너 추가 -->
+    <div class="login-container">
+        <h1>로그인 페이지</h1>
+        
+        <!-- form 태그에 method와 action을 명시하여 login.php로 전송하도록 합니다 -->
+        <!-- *주의: form action="login.php" method="POST"로 수정했습니다. -->
+        <form action="login.php" method="POST"> 
+            
+            <!-- 아이디/이메일 입력 필드 -->
+            <!-- *주의: label 텍스트를 "아이디/이메일"로 통일했습니다. -->
+            <label for="username">아이디/이메일:</label>
+            <input type="text" id="username" name="username" required>
+            
+            <!-- 비밀번호 입력 필드 -->
+            <label for="password">비밀번호:</label>
+            <!-- *주의: input type을 "password"로, 불필요한 for 속성을 제거했습니다. -->
+            <input type="password" id="password" name="password" required>
+            
+            <!-- 로그인 버튼 -->
+            <button type="submit">로그인</button>
+        </form>
+    </div>
+</body>
+</html>
+</html>
